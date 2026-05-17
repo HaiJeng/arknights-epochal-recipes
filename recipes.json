@@ -1,0 +1,723 @@
+{
+  "version": "1.0",
+  "game": "明日方舟",
+  "mode": "生息演算 二期",
+  "last_updated": "2026-05-17",
+  "basic_resources": [
+    "清水",
+    "木材",
+    "石材",
+    "澄亮石",
+    "铁矿石"
+  ],
+  "recipes": [
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材", "清水"],
+      "output": "稻谷幼苗"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材", "清水"],
+      "output": "亚麻幼苗"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "蟹蟹抽水泵"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石材"],
+      "output": "高级捕猎笼"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "临时采集基站"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "通讯基站"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "建材加工台"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "干亚麻加工台"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石板"],
+      "output": "器械加工厂"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "饮品供给站"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石板"],
+      "output": "食品供给站"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["金属板"],
+      "output": "工具供给站"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "酿造加工厂"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "稻谷加工台"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "毛线加工台"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "羽兽蛋加工台"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "药品供给站"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "皮毛加工台"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "食品加工厂"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "外勤加工厂"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石板"],
+      "output": "金属加工厂"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石板"],
+      "output": "石料加工厂"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "木料加工厂"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "后勤加工厂"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "纺织加工厂"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "高台工事"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "虚影壁障"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "反应壁障"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["金属板", "澄亮石"],
+      "output": "补给车出发站台"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["金属板", "澄亮石"],
+      "output": "补给车中转站台"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["金属板", "澄亮石"],
+      "output": "补给车终点站台"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材", "铁矿石"],
+      "output": "补给车直行轨道"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材", "铁矿石"],
+      "output": "补给车转角轨道"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["金属板"],
+      "output": "动力补给站"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["金属板"],
+      "output": "引雷针"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["铁矿石", "木材"],
+      "output": "喷拒器"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "缚网发射台"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "杂木林再生站"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石材"],
+      "output": "巨大岩石再生站"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["铁矿石"],
+      "output": "奇异矿脉再生站"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["金属板", "清水"],
+      "output": "营养液喷洒器"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石材"],
+      "output": "蟹笼"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石材", "木材"],
+      "output": "小型兽栏"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "野生动物引诱装置"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "捕猎笼"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石板", "木板"],
+      "output": "大型兽栏"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石板", "清水"],
+      "output": "澄澈清泉"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石板"],
+      "output": "清幽盆栽"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板", "石板"],
+      "output": "简约长椅"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石板", "澄亮石"],
+      "output": "迎风招展"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "荒地秘匣:特制水上平台"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石材"],
+      "output": "荒地秘匣:支援轰隆隆"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石材"],
+      "output": "荒地秘匣:安眠迷香"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["铁矿石"],
+      "output": "荒地秘匣:反侦察藏匿机"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石材"],
+      "output": "荒地秘匣:护盾遥控器"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石材"],
+      "output": "冰爆罐Ⅱ"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["铁矿石"],
+      "output": "荒地秘匣:支援补给站"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木材", "石材"],
+      "output": "荒地秘匣:支援起重机"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石材", "铁矿石"],
+      "output": "荒地秘匣:支援源石炸弹"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["石材"],
+      "output": "激励剂III"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板"],
+      "output": "制备加工厂"
+    },
+    {
+      "facility": "合成界面",
+      "level": 1,
+      "inputs": ["木板", "石板"],
+      "output": "装备供给站"
+    },
+    {
+      "facility": "稻谷幼苗",
+      "level": 1,
+      "inputs": [],
+      "output": "稻谷"
+    },
+    {
+      "facility": "亚麻幼苗",
+      "level": 1,
+      "inputs": [],
+      "output": "干亚麻"
+    },
+    {
+      "facility": "木料加工厂",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "木板"
+    },
+    {
+      "facility": "建材加工台",
+      "level": 1,
+      "inputs": ["木材"],
+      "output": "木板"
+    },
+    {
+      "facility": "建材加工台",
+      "level": 1,
+      "inputs": ["石材"],
+      "output": "石板"
+    },
+    {
+      "facility": "建材加工台",
+      "level": 1,
+      "inputs": ["铁矿石"],
+      "output": "金属板"
+    },
+    {
+      "facility": "干亚麻加工台",
+      "level": 2,
+      "inputs": ["干亚麻"],
+      "output": "布匹"
+    },
+    {
+      "facility": "干亚麻加工台",
+      "level": 1,
+      "inputs": ["干亚麻"],
+      "output": "营养浓缩液"
+    },
+    {
+      "facility": "外勤加工厂",
+      "level": 3,
+      "inputs": ["干亚麻", "木板"],
+      "output": "整箱的外勤用品"
+    },
+    {
+      "facility": "制备加工厂",
+      "level": 2,
+      "inputs": ["木板", "布匹"],
+      "output": "整箱的医疗用品"
+    },
+    {
+      "facility": "制备加工厂",
+      "level": 1,
+      "inputs": ["皮毛"],
+      "output": "工业纤维"
+    },
+    {
+      "facility": "制备加工厂",
+      "level": 1,
+      "inputs": ["营养浓缩液", "清水"],
+      "output": "整箱的能量剂"
+    },
+    {
+      "facility": "木料加工厂",
+      "level": 1,
+      "inputs": ["干亚麻", "木板"],
+      "output": "整箱的外勤用品"
+    },
+    {
+      "facility": "木料加工厂",
+      "level": 1,
+      "inputs": ["大米", "木板"],
+      "output": "整箱的口粮"
+    },
+    {
+      "facility": "木料加工厂",
+      "level": 1,
+      "inputs": ["木板", "布匹"],
+      "output": "整箱的医疗用品"
+    },
+    {
+      "facility": "食品加工厂",
+      "level": 2,
+      "inputs": ["大米", "木板"],
+      "output": "整箱的口粮"
+    },
+    {
+      "facility": "酿造加工厂",
+      "level": 2,
+      "inputs": ["营养浓缩液", "清水"],
+      "output": "整箱的能量剂"
+    },
+    {
+      "facility": "酿造加工厂",
+      "level": 2,
+      "inputs": ["稻谷", "清水"],
+      "output": "整箱的饮料"
+    },
+    {
+      "facility": "蟹壳加工台",
+      "level": 2,
+      "inputs": ["蟹壳碎片"],
+      "output": "粘合剂"
+    },
+    {
+      "facility": "蟹壳加工台",
+      "level": 1,
+      "inputs": ["蟹壳碎片"],
+      "output": "防水革"
+    },
+    {
+      "facility": "皮毛加工台",
+      "level": 2,
+      "inputs": ["皮毛"],
+      "output": "防水革"
+    },
+    {
+      "facility": "皮毛加工台",
+      "level": 1,
+      "inputs": ["皮毛"],
+      "output": "工业纤维"
+    },
+    {
+      "facility": "毛线加工台",
+      "level": 2,
+      "inputs": ["毛线"],
+      "output": "工业纤维"
+    },
+    {
+      "facility": "毛线加工台",
+      "level": 1,
+      "inputs": ["毛线"],
+      "output": "布匹"
+    },
+    {
+      "facility": "稻谷加工台",
+      "level": 1,
+      "inputs": ["稻谷"],
+      "output": "粘合剂"
+    },
+    {
+      "facility": "稻谷加工台",
+      "level": 2,
+      "inputs": ["稻谷"],
+      "output": "大米"
+    },
+    {
+      "facility": "羽兽蛋加工台",
+      "level": 1,
+      "inputs": ["羽兽蛋"],
+      "output": "粘合剂"
+    },
+    {
+      "facility": "羽兽蛋加工台",
+      "level": 2,
+      "inputs": ["羽兽蛋"],
+      "output": "营养浓缩液"
+    },
+    {
+      "facility": "后勤加工厂",
+      "level": 2,
+      "inputs": ["石板", "金属板"],
+      "output": "整箱的工具"
+    },
+    {
+      "facility": "后勤加工厂",
+      "level": 1,
+      "inputs": ["稻谷"],
+      "output": "大米"
+    },
+    {
+      "facility": "后勤加工厂",
+      "level": 1,
+      "inputs": ["蟹壳碎片"],
+      "output": "防水革"
+    },
+    {
+      "facility": "石料加工厂",
+      "level": 2,
+      "inputs": ["石板", "防水革"],
+      "output": "整箱的装备"
+    },
+    {
+      "facility": "石料加工厂",
+      "level": 1,
+      "inputs": ["石板", "金属板"],
+      "output": "整箱的工具"
+    },
+    {
+      "facility": "石料加工厂",
+      "level": 1,
+      "inputs": ["石材"],
+      "output": "石板"
+    },
+    {
+      "facility": "器械加工厂",
+      "level": 3,
+      "inputs": ["粘合剂", "金属板"],
+      "output": "整箱的器械"
+    },
+    {
+      "facility": "纺织加工厂",
+      "level": 2,
+      "inputs": ["防水革", "粘合剂"],
+      "output": "整箱的防护器具"
+    },
+    {
+      "facility": "纺织加工厂",
+      "level": 1,
+      "inputs": ["石板", "防水革"],
+      "output": "整箱的装备"
+    },
+    {
+      "facility": "纺织加工厂",
+      "level": 1,
+      "inputs": ["毛线"],
+      "output": "布匹"
+    },
+    {
+      "facility": "外勤加工厂",
+      "level": 1,
+      "inputs": ["防水革", "粘合剂"],
+      "output": "整箱的防护器具"
+    },
+    {
+      "facility": "金属加工厂",
+      "level": 1,
+      "inputs": ["粘合剂", "金属板"],
+      "output": "整箱的器械"
+    },
+    {
+      "facility": "金属加工厂",
+      "level": 2,
+      "inputs": ["工业纤维", "金属板"],
+      "output": "整箱的武器"
+    },
+    {
+      "facility": "金属加工厂",
+      "level": 1,
+      "inputs": ["铁矿石"],
+      "output": "金属板"
+    },
+    {
+      "facility": "小型兽栏",
+      "level": 1,
+      "inputs": ["角跳兽"],
+      "output": "毛线"
+    },
+    {
+      "facility": "小型兽栏",
+      "level": 1,
+      "inputs": ["苔生兽"],
+      "output": "皮毛"
+    },
+    {
+      "facility": "小型兽栏",
+      "level": 1,
+      "inputs": ["岩壳蟹"],
+      "output": "蟹壳碎片"
+    },
+    {
+      "facility": "小型兽栏",
+      "level": 1,
+      "inputs": ["荧羽兽"],
+      "output": "羽兽蛋"
+    },
+    {
+      "facility": "小型兽栏",
+      "level": 1,
+      "inputs": ["啄奔羽兽"],
+      "output": "羽兽蛋"
+    },
+    {
+      "facility": "小型兽栏",
+      "level": 1,
+      "inputs": ["绒绒兽"],
+      "output": "粗制赤金"
+    },
+    {
+      "facility": "大型兽栏",
+      "level": 1,
+      "inputs": ["角跳兽"],
+      "output": "毛线"
+    },
+    {
+      "facility": "大型兽栏",
+      "level": 1,
+      "inputs": ["苔生兽"],
+      "output": "皮毛"
+    },
+    {
+      "facility": "大型兽栏",
+      "level": 1,
+      "inputs": ["岩壳蟹"],
+      "output": "蟹壳碎片"
+    },
+    {
+      "facility": "大型兽栏",
+      "level": 1,
+      "inputs": ["荧羽兽"],
+      "output": "羽兽蛋"
+    },
+    {
+      "facility": "大型兽栏",
+      "level": 1,
+      "inputs": ["啄奔羽兽"],
+      "output": "羽兽蛋"
+    },
+    {
+      "facility": "大型兽栏",
+      "level": 1,
+      "inputs": ["绒绒兽"],
+      "output": "粗制赤金"
+    },
+    {
+      "facility": "大型兽栏",
+      "level": 1,
+      "inputs": ["灵绒兽"],
+      "output": "粗制赤金"
+    },
+    {
+      "facility": "大型兽栏",
+      "level": 1,
+      "inputs": ["落沙晶蹄兽"],
+      "output": "晶肝茸髓"
+    }
+  ]
+}
